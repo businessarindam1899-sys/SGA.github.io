@@ -1,0 +1,539 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shrimati Gouri Agriculture | Vermicompost & Goat Farming</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    :root{
+      --green:#1f8f3a;
+      --darkgreen:#0f3d2e;
+      --white:#ffffff;
+      --softyellow:#f7c948;
+      --bg:#f4fbf6;
+      --text:#0b1b13;
+      --muted:#4b5a53;
+      --card:#ffffff;
+      --border:rgba(15,61,46,0.15);
+      --shadow: 0 10px 30px rgba(15,61,46,0.12);
+    }
+
+    body{ background: var(--bg); color: var(--text); }
+    .nav-wrap{ background: rgba(15,61,46,0.92); backdrop-filter: blur(8px); border-bottom: 1px solid rgba(255,255,255,0.08); }
+    .brand-dot{ width:10px; height:10px; border-radius:50%; background: var(--softyellow); display:inline-block; margin-right:10px; box-shadow: 0 0 0 6px rgba(247,201,72,0.15); }
+
+    .hero{
+      padding: 110px 0 60px;
+      background:
+        linear-gradient(120deg, rgba(15,61,46,0.92), rgba(31,143,58,0.80)),
+        radial-gradient(1000px 500px at 10% 10%, rgba(247,201,72,0.22), transparent 60%);
+      color: var(--white);
+    }
+    .hero .badge{
+      background: rgba(247,201,72,0.16);
+      border: 1px solid rgba(247,201,72,0.35);
+      color: var(--white);
+    }
+    .hero h1{ letter-spacing: -0.02em; }
+    .cta-btn{
+      background: var(--softyellow);
+      color: #1b1b1b;
+      border: none;
+      font-weight: 700;
+    }
+    .cta-btn:hover{ filter: brightness(0.95); }
+
+    .section{ padding: 60px 0; }
+    .cardx{
+      background: var(--card);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+      border-radius: 16px;
+    }
+    .pill{
+      display:inline-flex; gap:8px; align-items:center;
+      padding: 8px 12px; border-radius: 999px;
+      background: rgba(31,143,58,0.10);
+      border: 1px solid rgba(31,143,58,0.18);
+      color: var(--darkgreen);
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+    .kpi{
+      border-left: 4px solid var(--softyellow);
+      padding-left: 12px;
+    }
+    .muted{ color: var(--muted); }
+
+    .tabs-card{ overflow:hidden; }
+    .nav-pills .nav-link{
+      color: var(--darkgreen);
+      background: rgba(15,61,46,0.05);
+      border: 1px solid rgba(15,61,46,0.10);
+      margin-right: 10px;
+      font-weight: 700;
+    }
+    .nav-pills .nav-link.active{
+      background: var(--darkgreen);
+      color: var(--white);
+      border-color: rgba(255,255,255,0.10);
+    }
+
+    .tag{
+      display:inline-block;
+      padding: 6px 10px;
+      border-radius: 999px;
+      background: rgba(247,201,72,0.16);
+      border: 1px solid rgba(247,201,72,0.35);
+      color: var(--darkgreen);
+      font-weight: 700;
+      font-size: 0.9rem;
+    }
+
+    .table thead th{
+      background: rgba(15,61,46,0.06);
+      color: var(--darkgreen);
+      border-bottom: 1px solid rgba(15,61,46,0.15);
+    }
+
+    footer{
+      background: var(--darkgreen);
+      color: rgba(255,255,255,0.85);
+      padding: 28px 0;
+      border-top: 1px solid rgba(255,255,255,0.08);
+    }
+    a{ text-decoration: none; }
+    .link-lightish{ color: rgba(255,255,255,0.9); }
+    .link-lightish:hover{ color: var(--softyellow); }
+  </style>
+</head>
+
+<body>
+  <!-- Top Nav -->
+  <nav class="navbar navbar-expand-lg navbar-dark nav-wrap fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#home">
+        <span class="brand-dot"></span> Shrimati Gouri Agriculture
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="nav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#tabs">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#goats">Goat Types</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact / Order</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header id="home" class="hero">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-7">
+          <span class="badge rounded-pill px-3 py-2 mb-3">Vermicompost + Goat farming • Professional supply</span>
+          <h1 class="display-5 fw-bold mb-3">Organic soil strength. Premium chevon supply.</h1>
+          <p class="lead mb-4">
+            Shrimati Gouri Agriculture supplies quality vermicompost and farm-raised goats with consistent availability—built for repeat buyers,
+            traders, and bulk orders.
+          </p>
+          <div class="d-flex gap-3 flex-wrap">
+            <a class="btn btn-lg cta-btn" href="#contact">Order on WhatsApp</a>
+            <a class="btn btn-lg btn-outline-light" href="#tabs">View offerings</a>
+          </div>
+          <div class="row mt-4 g-3">
+            <div class="col-md-4">
+              <div class="kpi">
+                <div class="fw-bold">Vermicompost</div>
+                <div class="muted" style="color:rgba(255,255,255,0.8)!important;">Bulk & repeat supply</div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="kpi">
+                <div class="fw-bold">Goat stock</div>
+                <div class="muted" style="color:rgba(255,255,255,0.8)!important;">Only 3 breeds now</div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="kpi">
+                <div class="fw-bold">Fast response</div>
+                <div class="muted" style="color:rgba(255,255,255,0.8)!important;">WhatsApp: 9233768363</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-5">
+          <div class="cardx p-4">
+            <div class="d-flex justify-content-between align-items-start">
+              <div>
+                <div class="pill mb-2">Market-ready presence</div>
+                <h5 class="fw-bold mb-2">What buyers get</h5>
+                <p class="muted mb-0">Clean communication, planned supply, and quick quotes.</p>
+              </div>
+              <span class="tag">Assam • India</span>
+            </div>
+            <hr>
+            <ul class="mb-0">
+              <li>Vermicompost suited for vegetables, nurseries, and field crops.</li>
+              <li>Chevon-focused supply for daily demand and special occasions.</li>
+              <li>Enquiry-first model: we expand inventory based on demand.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Tabs -->
+  <section id="tabs" class="section">
+    <div class="container">
+      <div class="d-flex justify-content-between align-items-end flex-wrap gap-3 mb-3">
+        <div>
+          <h2 class="fw-bold mb-1">Offerings</h2>
+          <p class="muted mb-0">Professional presentation for vermicompost + goat farming buyers.</p>
+        </div>
+        <span class="pill">Green • White • Dark green • Yellow accent</span>
+      </div>
+
+      <div class="cardx tabs-card p-3 p-md-4">
+        <ul class="nav nav-pills mb-3" role="tablist">
+          <li class="nav-item" role="presentation">
+            <button class="nav-link active" data-bs-toggle="pill" data-bs-target="#t1" type="button" role="tab">
+              Vermicompost
+            </button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link" data-bs-toggle="pill" data-bs-target="#t2" type="button" role="tab">
+              Goat farming
+            </button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link" data-bs-toggle="pill" data-bs-target="#t3" type="button" role="tab">
+              Why buyers choose us
+            </button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link" data-bs-toggle="pill" data-bs-target="#t4" type="button" role="tab">
+              Contact / Order
+            </button>
+          </li>
+        </ul>
+
+        <div class="tab-content">
+          <div class="tab-pane fade show active" id="t1" role="tabpanel" tabindex="0">
+            <div class="row g-4">
+              <div class="col-lg-7">
+                <h3 class="fw-bold">Vermicompost that buyers trust</h3>
+                <p class="muted">
+                  We focus on consistent processing and clean supply—so farms and nurseries can reorder with confidence.
+                </p>
+                <ul>
+                  <li>Bulk supply planning for farms, nurseries, and resellers.</li>
+                  <li>Ideal as a base organic input for vegetables and cash crops.</li>
+                  <li>Share quantity + delivery location to get a quick quote.</li>
+                </ul>
+              </div>
+              <div class="col-lg-5">
+                <div class="cardx p-3">
+                  <div class="fw-bold mb-2">Quick enquiry</div>
+                  <div class="muted mb-3">Send quantity + location to get today’s rate.</div>
+                  <a class="btn cta-btn w-100" href="#contact">Enquire now</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-pane fade" id="t2" role="tabpanel" tabindex="0">
+            <div class="row g-4">
+              <div class="col-lg-7">
+                <h3 class="fw-bold">Goat farming for chevon demand</h3>
+                <p class="muted">
+                  Buyers often choose goats by taste preference, tenderness, and occasion—so we keep a focused stock today,
+                  and we add more breeds when demand is proven.
+                </p>
+                <ul>
+                  <li><span class="tag">In stock (only 3)</span> Black Bengal + Osmanabadi + Jamunapari.</li>
+                  <li>Other breeds shown are for information and enquiry.</li>
+                  <li>Share weight range + date to confirm availability.</li>
+                </ul>
+              </div>
+              <div class="col-lg-5">
+                <div class="cardx p-3">
+                  <div class="fw-bold mb-2">Premium taste positioning</div>
+                  <p class="muted mb-0">
+                    For many customers, chevon becomes memorable when it is clean-smelling, rich, and satisfying—exploring breeds
+                    can feel like discovering new “levels” of tenderness for special meals.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-pane fade" id="t3" role="tabpanel" tabindex="0">
+            <div class="row g-4">
+              <div class="col-lg-6">
+                <div class="cardx p-4 h-100">
+                  <div class="fw-bold mb-2">Reliability</div>
+                  <p class="muted mb-0">Clear communication and planned supply for repeat buying.</p>
+                </div>
+              </div>
+              <div class="col-lg-6">
+                <div class="cardx p-4 h-100">
+                  <div class="fw-bold mb-2">Focused stock</div>
+                  <p class="muted mb-0">Only 3 breeds stocked now, so availability checks are fast and accurate.</p>
+                </div>
+              </div>
+              <div class="col-lg-6">
+                <div class="cardx p-4 h-100">
+                  <div class="fw-bold mb-2">Enquiry-based expansion</div>
+                  <p class="muted mb-0">We add new goat breeds into inventory based on real buyer demand.</p>
+                </div>
+              </div>
+              <div class="col-lg-6">
+                <div class="cardx p-4 h-100">
+                  <div class="fw-bold mb-2">Fast ordering</div>
+                  <p class="muted mb-0">One-click WhatsApp ordering with a pre-filled message.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-pane fade" id="t4" role="tabpanel" tabindex="0">
+            <div class="row g-4">
+              <div class="col-lg-6">
+                <h3 class="fw-bold">Order / enquiry</h3>
+                <p class="muted mb-3">Fastest method: WhatsApp. Send breed + quantity + location + date.</p>
+                <div class="cardx p-3">
+                  <div class="mb-2 fw-bold">WhatsApp</div>
+                  <div class="muted mb-3">9233768363</div>
+                  <a class="btn cta-btn w-100" href="https://wa.me/919233768363?text=Hello%20Shrimati%20Gouri%20Agriculture%2C%20I%20want%20to%20order%20goat%20%2F%20vermicompost.%0ARequirement%3A%0ABreed%3A%20(Black%20Bengal%2FOsmanabadi%2FJamunapari)%0AQuantity%3A%0ALocation%3A%0ADate%3A">
+                    WhatsApp for ordering
+                  </a>
+                </div>
+              </div>
+              <div class="col-lg-6">
+                <div class="cardx p-4">
+                  <form onsubmit="return fakeSubmit(event)">
+                    <div class="mb-3">
+                      <label class="form-label fw-bold">Name</label>
+                      <input required class="form-control" type="text" placeholder="Your name">
+                    </div>
+                    <div class="mb-3">
+                      <label class="form-label fw-bold">Phone / WhatsApp</label>
+                      <input required class="form-control" type="text" placeholder="+91 9233768363">
+                    </div>
+                    <div class="mb-3">
+                      <label class="form-label fw-bold">What do you want?</label>
+                      <select class="form-select">
+                        <option>Vermicompost</option>
+                        <option>Goat order</option>
+                        <option>Both</option>
+                      </select>
+                    </div>
+                    <div class="mb-3">
+                      <label class="form-label fw-bold">Message</label>
+                      <textarea required class="form-control" rows="4" placeholder="Quantity, breed preference, delivery location, date"></textarea>
+                    </div>
+                    <button class="btn cta-btn w-100" type="submit">Send enquiry</button>
+                    <div id="formMsg" class="small mt-2 muted"></div>
+                  </form>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Goat Types -->
+  <section id="goats" class="section bg-light">
+    <div class="container">
+      <div class="d-flex justify-content-between align-items-end flex-wrap gap-3 mb-3">
+        <div>
+          <h2 class="fw-bold mb-1">Goat types Indians buy</h2>
+          <p class="muted mb-0">
+            We show common breeds for information and enquiries, and we expand inventory based on demand.
+          </p>
+        </div>
+        <span class="tag">In stock: 3 breeds • Others: on-demand</span>
+      </div>
+
+      <div class="cardx p-3 p-md-4">
+        <p class="muted mb-3">
+          Currently, we stock only these 3 breeds. Other breeds shown on this website are for information and enquiry—inventory is expanded based on demand.
+        </p>
+
+        <div class="table-responsive">
+          <table class="table align-middle mb-0">
+            <thead>
+              <tr>
+                <th>Breed</th>
+                <th>Why buyers like it</th>
+                <th>Typical positioning</th>
+                <th>Stock</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="fw-bold">Black Bengal</td>
+                <td>High demand in many Indian markets; an Indian registered breed listed by ICAR-NBAGR.</td>
+                <td>Premium taste-driven chevon</td>
+                <td><span class="tag">Available</span></td>
+              </tr>
+              <tr>
+                <td class="fw-bold">Osmanabadi</td>
+                <td>Popular in meat trade and farming; suitable for regular chevon demand.</td>
+                <td>Steady demand for meat trade</td>
+                <td><span class="tag">Available</span></td>
+              </tr>
+              <tr>
+                <td class="fw-bold">Jamunapari</td>
+                <td>Indian breed known for larger frame and dual-purpose reputation (milk + meat).</td>
+                <td>Large, premium presence</td>
+                <td><span class="tag">Limited</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="mt-4">
+          <div class="fw-bold mb-2">Other breeds (information / enquiry)</div>
+          <div class="d-flex gap-2 flex-wrap">
+            <span class="pill">Barbari</span>
+            <span class="pill">Beetal</span>
+            <span class="pill">Sirohi</span>
+            <span class="pill">Boer (cross)</span>
+          </div>
+          <p class="muted mt-2 mb-0">Ask if you want any of these—stock can be planned if demand is confirmed.</p>
+        </div>
+
+        <hr class="my-4">
+        <div class="row g-3">
+          <div class="col-lg-8">
+            <div class="fw-bold mb-1">Taste note (premium positioning)</div>
+            <p class="muted mb-0">
+              Many customers prefer chevon that feels clean, rich, and satisfying—trying different breeds can match different texture and flavor expectations for special meals.
+            </p>
+          </div>
+          <div class="col-lg-4">
+            <a class="btn cta-btn w-100" href="#contact">Ask what’s ready today</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-6">
+          <h2 class="fw-bold">About Shrimati Gouri Agriculture</h2>
+          <p class="muted">
+            We operate in two high-demand segments: organic vermicompost and goat farming for India’s chevon market—built for buyers who value consistency.
+          </p>
+          <div class="d-flex gap-2 flex-wrap">
+            <span class="pill">Vermicompost supply</span>
+            <span class="pill">Goat farming</span>
+            <span class="pill">Bulk orders</span>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="cardx p-4">
+            <div class="fw-bold mb-2">Business info</div>
+            <div class="muted">Update address + delivery coverage anytime.</div>
+            <hr>
+            <ul class="mb-0">
+              <li>Service area: Assam + inter-state supply (as per order).</li>
+              <li>Current goat stock: Black Bengal, Osmanabadi, Jamunapari.</li>
+              <li>Enquiry: WhatsApp + contact form.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="cardx p-4 p-md-5">
+        <div class="row g-4">
+          <div class="col-lg-6">
+            <h2 class="fw-bold mb-2">Contact for ordering</h2>
+            <p class="muted mb-3">Fastest response on WhatsApp.</p>
+            <div class="cardx p-3" style="box-shadow:none;">
+              <div class="fw-bold">Phone / WhatsApp</div>
+              <div class="muted">+91 9233768363</div>
+              <hr>
+              <div class="fw-bold">Email</div>
+              <div class="muted">orders@shrimatigouriagri.com</div>
+              <hr>
+              <div class="fw-bold">Location</div>
+              <div class="muted">Assam, India</div>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="fw-bold mb-2">One-click WhatsApp order</div>
+            <div class="muted mb-3">Opens chat using international-format wa.me link (no symbols/spaces).</div>
+            <a class="btn cta-btn w-100 mb-3" href="https://wa.me/919233768363?text=Hello%20Shrimati%20Gouri%20Agriculture%2C%20Please%20share%20today%E2%80%99s%20rate%20and%20availability.%0ARequirement%3A%20(Vermicompost%2FGoat)%0ABreed%3A%20(Black%20Bengal%2FOsmanabadi%2FJamunapari)%0AQuantity%3A%0ALocation%3A%0ADate%3A">
+              WhatsApp to place order
+            </a>
+
+            <div class="small muted">
+              Note: This is a static website. The form shows a confirmation message, but it won’t send email unless connected to a backend.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container d-flex justify-content-between align-items-center flex-wrap gap-2">
+      <div>© <span id="year"></span> Shrimati Gouri Agriculture</div>
+      <div class="small">
+        <a class="link-lightish" href="#home">Home</a> •
+        <a class="link-lightish" href="#tabs">Services</a> •
+        <a class="link-lightish" href="#goats">Goat Types</a> •
+        <a class="link-lightish" href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // Smooth scroll
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', e=>{
+        const href = a.getAttribute('href');
+        if(!href || href.length < 2) return;
+        const el = document.querySelector(href);
+        if(el){
+          e.preventDefault();
+          el.scrollIntoView({behavior:'smooth'});
+        }
+      });
+    });
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    function fakeSubmit(e){
+      e.preventDefault();
+      const msg = document.getElementById('formMsg');
+      msg.textContent = "Enquiry noted. For fastest confirmation, please WhatsApp on 9233768363.";
+      return false;
+    }
+  </script>
+</body>
+</html>
